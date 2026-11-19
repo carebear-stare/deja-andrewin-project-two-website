@@ -34,10 +34,12 @@ figcaption {
     font-weight: normal;
 }
 a {
-    font-family: Arial;
+    font-family: Tahoma;
     font-size: 12pt;
     font-weight: normal;
     flex-wrap: wrap;
+    color: #fefdfa;
+    text-decoration: none;
 }
 nav{
     display: flex;
@@ -129,11 +131,13 @@ body {
     text-align: center;
     display: flex;
     justify-content: center;
+    color:#264F99;
 }
 .section-two-resource-one,
 .section-two-resource-two,
 .section-two-resource-three,
-.section-two-resource-four {
+.section-two-resource-four,
+.section-two-resource-five {
     background-color: #264F99;
     color:#fefdfa;
     border-radius: 20px;
@@ -146,6 +150,7 @@ body {
     overflow: hidden;
     margin-right: 20px;
     flex-direction: column;
+    text-align: center;
 }
 .section-three-text {
     margin-bottom: 50px;
@@ -175,7 +180,7 @@ body {
     transition: all 0.3s ease;
     align-items: flex-end;
     justify-content: center;
-    display: flex
+    display: flex;
 }
 .button:hover {
     background-color: #Fcb788;
@@ -183,4 +188,13 @@ body {
 }
 iframe {
     margin-left: 150px;
+}
+.copyright {
+    font-family: Tahoma;
+    font-weight: normal;
+    font-size: 10pt;
+    margin-top: 150px;
+}
+.section-three-heading {
+        color:#264F99;
 }

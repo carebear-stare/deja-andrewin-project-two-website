@@ -34,10 +34,12 @@ figcaption {
     font-weight: normal;
 }
 a {
-    font-family: Arial;
+    font-family: Tahoma;
     font-size: 12pt;
     font-weight: normal;
     flex-wrap: wrap;
+    color: #fefdfa;
+    text-decoration: none;
 }
 nav{
     display: flex;
@@ -105,7 +107,7 @@ body {
     height: auto;
     color: #333333;
 }
-.section-two-text {
+.section-two-header {
     color: #333333;
     justify-content: center;
     text-align: center;
@@ -141,4 +143,33 @@ body {
 .scroll-container img {
     display: inline-block;
     padding: 20px;
+}
+.section-two-text {
+    font-family: Tahoma;
+    font-weight: normal;
+    font-size: 10pt;
+}
+.copyright {
+    font-family: Tahoma;
+    font-weight: normal;
+    font-size: 10pt;
+    margin-top: 315px;
+}
+.description-box-one,
+.description-box-two,
+.description-box-three,
+.description-box-four,
+.description-box-five,
+.description-box-six {
+    background-color: #fefdfa;
+    color: #333333;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 30px;
+    margin: 0 auto;
+    width: 25%;
+    text-align: center;
+    overflow-wrap: break-word;
 }
