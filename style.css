@@ -121,6 +121,7 @@ body {
     padding-bottom: 6.25rem;
     padding-left: 10.9375rem;
     text-wrap: pretty;
+    margin-bottom: 0;
 }
 .section-two {
     background-color: #fefdfa;
@@ -142,6 +143,7 @@ body {
 .section-two-header {
     color: #264F99;
     text-wrap: balance;
+    margin-top: 0;
 }
 .section-two-body-copy {
     color:#333333;
@@ -207,7 +209,7 @@ body {
     justify-content: center;
     margin: 0 auto;
     padding-bottom: 6.25rem;
-    gap: 40px;
+    gap: 2.5rem;
 }
 .section-three-testimonial-one,
 .section-three-testimonial-two,
@@ -215,14 +217,15 @@ body {
 .section-three-testimonial-four {
     background-color: #264F99;
     color:#fefdfa;
-    border-radius: 20px;
-    padding: 15px;
+    border-radius: 1.25rem;
+    padding: 0.9375rem;
     box-sizing: border-box;
     align-items: center;
     justify-content: center;
     display: flex;
+    flex-direction: column;
     text-align: center;
-    flex-basis: 300px;
+    flex-basis: 18.75rem;
     transition: all 0.3s ease;
     transition: transform 0.3s ease;
 }
@@ -279,7 +282,7 @@ footer {
     text-align: center;
     letter-spacing: 0.05em;
     margin-bottom: 2.5rem;
-    width: 80px;
+    width: 5rem;
 }
 .footer-button:hover {
     background-color: #fcb788;
@@ -372,12 +375,6 @@ footer {
         padding-top: 6.25rem;
         padding-bottom: 6.25rem;
     }
-    footer {
-        background-color: #333333;
-        width: 100%;
-        margin: 0;
-        padding: 0;
-    }
     .left {
         display: flex;
         flex-direction: column;
@@ -396,10 +393,25 @@ footer {
         text-align: center;
         padding: 0 3.125rem 2.8125rem 3.125rem;
     }
+    .section-two-header {
+        margin-top: 0;
+    }
     .button {
         align-self: center;
         margin-right: 0;
         margin-bottom: 1.25rem;
+    }
+    iframe {
+        width: 100vw;
+    }
+    .section-three-testimonials {
+        flex-direction: column;
+    }
+    footer {
+        background-color: #333333;
+        width: 100%;
+        margin: 0;
+        padding: 0;
     }
     .top {
         display: flex;

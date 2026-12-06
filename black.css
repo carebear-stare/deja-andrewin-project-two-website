@@ -4,7 +4,7 @@ h1 {
     font-style: normal;
     font-size: 6.8333rem;
     white-space: nowrap;
-    color: #264F99;
+    color: #Fcb788;
     text-transform: uppercase;
     letter-spacing: 0.05em;
     margin: 0;
@@ -108,69 +108,100 @@ body {
     max-width: 100%;
 }
 .section-one {
+    background-color: #264F99;
+    width: 100%;
+    max-width: 100vw;
+    height: auto;
+}
+.section-one-body-copy {
+    color: #fefdfa;
+    padding-bottom: 6.25rem;
+    padding-left: 10.9375rem;
+    text-wrap: pretty;
+    margin-bottom: 0;
+}
+.section-two {
     background-color: #Fcb788;
     width: 100%;
     height: auto;
-    grid-row: 1/2;
-    padding-left: 150px;
-    padding-top: 125px;
-}
-.section-one-body-copy {
     color: #333333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
-.section-two {
-    background-color: #d2c0eb;
-    grid-row: 2/3;
-    width: 100%;
-    height: auto;
-    color: #333333;
+.section-two-text {
+    text-align: center;
+    padding-top: 6.25rem;
+    padding-bottom: 2.8125rem;
+    text-wrap: pretty;
+    margin: 0;
 }
 .section-two-header {
-    color: #333333;
-    justify-content: center;
-    text-align: center;
-    display: flex;
-    align-items: center;
+    color: #264F99;
+    margin: 0;
+    text-wrap: balance;
 }
 .scroll-container {
     background-color: #264F99;
-    overflow:auto;
-    white-space: nowrap;
-    padding: 20px;
+    overflow: auto;
+    white-space: no-wrap;
+    padding: 6.25rem 0 6.25rem 0;
+    margin: 0 0 6.25rem 0;
+    width: 80%;
+    max-width: 100vw;
+    height: auto;
     display: flex;
-    border-radius: 20px;
-    justify-content: center;
+    flex-direction: row;
+    align-items:flex-end;
+    border-radius: 1.25rem;
+}
+.container-item-one,
+.container-item-two,
+.container-item-three,
+.container-item-four,
+.container-item-five,
+.container-item-six {
+    display: flex;
+    flex-direction:column;
+    transition: transform 0.3s ease;
     align-items: center;
-    margin-bottom: 50px;
-    margin-left: 25px;
-    margin-right: 25px;
+    margin: 0 20px;
+}
+.container-item-one:hover,
+.container-item-two:hover,
+.container-item-three:hover,
+.container-item-four:hover,
+.container-item-five:hover,
+.container-item-six:hover {
+    transform: scale(1.05);
 }
 .scroll-container img {
-    display: inline-block;
-    padding: 20px;
+    padding-bottom: 2.8125rem;
 }
-.section-two-text {
-    font-family: Tahoma;
-    font-weight: normal;
-    font-size: 10pt;
-}
-.description-box-one,
-.description-box-two,
-.description-box-three,
-.description-box-four,
-.description-box-five,
-.description-box-six {
+.item-caption {
     background-color: #fefdfa;
-    color: #333333;
-    border-radius: 20px;
-    display: flex;
+    border-radius: 1.25rem;
+    padding: 0.9375rem;
+    box-sizing: border-box;
     align-items: center;
     justify-content: center;
-    padding: 10px 30px;
-    margin: 0 auto;
-    width: 25%;
+    display: flex;
     text-align: center;
-    overflow-wrap: break-word;
+    width: auto;
+    transition: all 0.3s ease;
+    transition: transform 0.3s ease;
+    flex-direction:column;
+    width: 415px;
+}
+.caption-header {
+    color: #264F99;
+    margin: 0;
+    padding: 3.125rem 0;
+}
+.caption-body-copy {
+    color:#333333;
+    margin: 0;
+    padding-bottom: 3.125rem;
 }
 footer {
     background-color: #333333;
@@ -274,6 +305,29 @@ footer {
         justify-content: flex-start;
         align-items: center;
         gap: 1.25rem;
+    }
+    .section-one {
+        width: 100%;
+        max-width: 100vw;
+        height: auto;
+        align-items: center;
+    }
+    h1 {
+        font-family: bebas-neue-pro, sans-serif;
+        font-weight: bold;
+        font-style: normal;
+        font-size: 6.8333rem;
+        color: #fcb788;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        margin: 0;
+        text-align: center;
+        padding: 6.25rem 0 1.875rem 0;
+    }
+    .section-one-body-copy {
+        color: #fefdfa;
+        text-align: center;
+        padding: 0 3.125rem 6.25rem 3.125rem;
     }
     footer {
         background-color: #333333;
